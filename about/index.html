@@ -39,43 +39,8 @@
   }
   </script>
 <link rel="stylesheet" href="/css/style.css">
-<style>
-@keyframes loaderFadeIn{from{opacity:0;}to{opacity:1;}}
-#loader.hidden{opacity:0;pointer-events:none;}
-</style>
 </head>
 <body>
-
-<!-- Loading screen -->
-<div id="loader" style="position:fixed;inset:0;background:#F0E5CF;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity 0.8s ease;">
-  <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0;animation:loaderFadeIn 0.6s ease 0.2s forwards;">
-    <!-- Loader: 8-pointed star -->
-    <polygon points="40,6 46,22 62,16 52,29 66,40 52,51 62,64 46,58 40,74 34,58 18,64 28,51 14,40 28,29 18,16 34,22" fill="none" stroke="#C4854A" stroke-width="1.5" opacity="0.6"/>
-    <polygon points="40,14 44,25 55,21 48,30 58,40 48,50 55,59 44,55 40,66 36,55 25,59 32,50 22,40 32,30 25,21 36,25" fill="none" stroke="#D4A853" stroke-width="1" opacity="0.5"/>
-    <circle cx="40" cy="40" r="8" fill="none" stroke="#C4854A" stroke-width="1.2" opacity="0.7"/>
-    <circle cx="40" cy="40" r="3" fill="#D4A853" opacity="0.8"/>
-  </svg>
-  <p style="font-family:'EB Garamond',serif;font-size:22px;font-style:italic;color:#8A6A4A;margin-top:20px;opacity:0;animation:loaderFadeIn 0.6s ease 0.5s forwards;letter-spacing:0.04em;">Aya Nimer</p>
-</div>
-
-<script>
-window.addEventListener('load', function() {
-  setTimeout(function() {
-    document.getElementById('loader').classList.add('hidden');
-    setTimeout(function() {
-      document.getElementById('loader').style.display = 'none';
-    }, 900);
-  }, 600);
-});
-</script>
-<script>
-window.addEventListener('load', function() {
-  setTimeout(function() {
-    document.getElementById('loader').classList.add('hidden');
-    setTimeout(function() { document.getElementById('loader').style.display = 'none'; }, 900);
-  }, 600);
-});
-</script>
 
 <nav>
   <a href="/" class="nav-logo">Aya Nimer</a>
@@ -132,13 +97,7 @@ window.addEventListener('load', function() {
       <!-- Writing in -->
       <div class="about-writing-in">
         <p class="about-meta-label">Writing in</p>
-        <div class="about-pubs">
-          <span class="pub-acacia">Acacia</span>
-          <span class="pub-ruckus">Ruckus</span>
-          <span class="pub-colorcongress">Color<br>Congress</span>
-          <span class="pub-service95">Service95</span>
-          <span class="pub-crosscurrents">CrossCurrents</span>
-        </div>
+        <p class="about-pubs">Acacia, Ruckus Journal, Color Congress, Service95, CrossCurrents, Pillars Fund</p>
       </div>
     </div>
 
