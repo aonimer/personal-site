@@ -67,11 +67,6 @@
 </nav>
 
   <div class="contact-simple">
-    <div class="contact-links">
-      <a href="https://www.linkedin.com/in/ayanimer/" target="_blank" rel="noopener noreferrer" class="contact-social-link">LinkedIn</a>
-      <a href="https://www.instagram.com/aonimer/" target="_blank" rel="noopener noreferrer" class="contact-social-link">Instagram</a>
-    </div>
-
     <form class="contact-form" id="contactForm">
       <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
       <div class="form-row">
@@ -84,7 +79,17 @@
       <p class="form-success" id="formSuccess">Message sent &#8212; I&#8217;ll be in touch soon.</p>
     </form>
   </div>
-  <footer><p>&#169; 2026 Aya Nimer</p></footer>
+  <footer style="display:flex;align-items:center;justify-content:space-between;">
+    <p>&#169; 2026 Aya Nimer</p>
+    <div style="display:flex;gap:20px;align-items:center;">
+      <a href="https://www.linkedin.com/in/ayanimer/" target="_blank" rel="noopener noreferrer" style="color:var(--dust);transition:color 0.2s;" onmouseover="this.style.color='var(--brick)'" onmouseout="this.style.color='var(--dust)'">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="3"/><line x1="8" y1="10" x2="8" y2="17"/><line x1="8" y1="7" x2="8" y2="7.5"/><line x1="12" y1="17" x2="12" y2="13"/><path d="M12 10c0 0 0 3 4 3v-3c-4 0-4-3-4-3z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/aonimer/" target="_blank" rel="noopener noreferrer" style="color:var(--dust);transition:color 0.2s;" onmouseover="this.style.color='var(--brick)'" onmouseout="this.style.color='var(--dust)'">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+      </a>
+    </div>
+  </footer>
 </div>
 
 
