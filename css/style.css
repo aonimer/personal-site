@@ -67,6 +67,10 @@ nav{position:relative;z-index:10;display:flex;justify-content:space-between;alig
 
 /* CONTACT PAGE */
 .contact-page{position:relative;z-index:1;min-height:80vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;}
+.contact-simple{padding:72px 52px 80px;max-width:600px;}
+.contact-links{display:flex;gap:32px;margin-bottom:44px;}
+.contact-social-link{font-size:18px;color:var(--brick);text-decoration:none;}
+.contact-social-link:hover{text-decoration:underline;}
 .contact-left{background:var(--brick);padding:88px 56px;height:100%;min-height:80vh;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;}
 .contact-left::before{content:'';position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Ccircle cx='24' cy='24' r='1.5' fill='%23D4A853' opacity='0.12'/%3E%3Ccircle cx='8' cy='8' r='1' fill='%23D4A853' opacity='0.08'/%3E%3Ccircle cx='40' cy='40' r='1' fill='%23D4A853' opacity='0.08'/%3E%3C/svg%3E");pointer-events:none;}
 .contact-eyebrow{font-size:11px;letter-spacing:0.3em;text-transform:uppercase;color:var(--ochre);margin-bottom:22px;position:relative;z-index:1;display:flex;align-items:center;gap:12px;}
